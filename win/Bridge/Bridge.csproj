@@ -1,0 +1,4 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><DefineConstants>$(DefineConstants);BRIDGE</DefineConstants></PropertyGroup>
+  <ItemGroup><EmbeddedResource Include="../../out/Bridge/viewer.html" LogicalName="viewer.html" /></ItemGroup>
+</Project>

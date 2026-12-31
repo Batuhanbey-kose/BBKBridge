@@ -1,0 +1,22 @@
+{
+  "name": "bbk-bridge",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build-ui.mjs",
+    "test": "python -I -B tests/check.py"
+  },
+  "dependencies": {
+    "@fontsource-variable/manrope": "5.2.8",
+    "@noble/ciphers": "2.5.0",
+    "@noble/hashes": "2.0.1",
+    "jsqr": "1.4.0",
+    "lucide": "0.563.0",
+    "qrcode-generator": "2.0.4"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "playwright-core": "1.66.1"
+  }
+}
